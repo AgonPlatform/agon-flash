@@ -108,7 +108,7 @@ bool vdp_ota_present(void) {
 	putch(0);
 	outstring("unlock");
 
-	for(n = 0; n < UNLOCKMATCHLENGTH+1; n++) test[n] = getCharAt(n+8, 3);
+	for(n = 0; n < sizeof test; n++) test[n] = getCharAt(n+8, 3);
 	// 3 - line on-screen
 	if(memcmp(test, "unlocked!",UNLOCKMATCHLENGTH) == 0) return true;
 	else return false;
