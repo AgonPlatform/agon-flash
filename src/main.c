@@ -25,7 +25,7 @@
 #include <stdio.h>
 #include <errno.h>
 #include <ctype.h>
-#include <mos_api.h>
+#include <agon/mos.h>
 #include "flash.h"
 #include "agontimer.h"
 #include "crc32.h"
@@ -139,7 +139,7 @@ bool containsESP32Header(uint8_t *filestart) {
 }
 
 void print_version(void) {
-	outstring("Agon firmware update utility v1.9\n\r\n\r");
+	outstring("Agon firmware update utility v1.10\n\r\n\r");
 }
 
 void usage(void) {
